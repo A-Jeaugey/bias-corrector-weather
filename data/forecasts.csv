@@ -1494,3 +1494,4 @@ date,tmax_prev,tmin_prev,prcp_prev,ws_prev,rad_prev,sun_prev,cloud_prev,source
 2026-11-30,5.7,3.7,1.1,7.2,3.33,3927.3,99.0,open-meteo
 2026-12-02,4.5,2.5,0.5,4.7,2.23,0.0,96.0,open-meteo
 2026-12-03,7.4,4.2,1.4,5.9,2.21,0.0,90.0,open-meteo
+2026-12-04,5.5,3.4,0.0,7.8,2.84,1513.77,97.0,open-meteo
