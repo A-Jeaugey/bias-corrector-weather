@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
-  "tmax_prev": 2.6,
-  "tmax_corr": 3.2,
-  "tmin_prev": -0.6,
-  "tmin_corr": -1.8,
+  "tmax_prev": 1.9,
+  "tmax_corr": 2.4,
+  "tmin_prev": -0.3,
+  "tmin_corr": -1.3,
   "modeles_utilises": {
     "tmax": "hgb_tmax.joblib",
     "tmin": "hgb_tmin.joblib"
