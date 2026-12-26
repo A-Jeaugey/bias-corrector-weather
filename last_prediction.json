@@ -3,7 +3,7 @@
   "tmax_prev": 9.2,
   "tmax_corr": 9.5,
   "tmin_prev": 6.5,
-  "tmin_corr": 6.2,
+  "tmin_corr": 5.2,
   "modeles_utilises": {
     "tmax": "hgb_tmax.joblib",
     "tmin": "hgb_tmin.joblib"
